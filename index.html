@@ -1,0 +1,423 @@
+<!doctype html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex, nofollow" data-podglad>
+<title>Noclegi Stoczek Łukowski - pokoje, ogród, sala z kominkiem | Dworek Izydory</title>
+<meta name="description" content="Całoroczne pokoje z łazienkami w Stoczku Łukowskim. Ogród z wiatą, grill, ognisko i plac zabaw, sala z kominkiem, obiady domowe. Dla rodzin, firm i grup szkolnych.">
+<link rel="icon" href="img/logo-120.png">
+<link rel="preload" as="image" href="img/hero-1600.webp" imagesrcset="img/hero-960.webp 960w, img/hero-1600.webp 1600w, img/hero-2560.webp 2560w" imagesizes="(orientation:portrait) 160vh, 100vw" fetchpriority="high">
+<link rel="preload" as="font" type="font/woff2" href="fonts/fraunces-rdzen.woff2" crossorigin>
+<style>
+@font-face{font-family:"Fraunces";font-weight:300 800;font-display:swap;src:url(fonts/fraunces-rdzen.woff2) format("woff2");unicode-range:U+0020-007E,U+00A0,U+00A9,U+00AB,U+00B0,U+00B7,U+00BB,U+00D3,U+00F3,U+2013-2014,U+2018-2019,U+201C-201E,U+2022,U+2026}
+@font-face{font-family:"Fraunces";font-weight:300 800;font-display:swap;src:url(fonts/fraunces-pl.woff2) format("woff2");unicode-range:U+0104-0107,U+0118-0119,U+0141-0144,U+015A-015B,U+0179-017C}
+@font-face{font-family:"Manrope";font-weight:400 800;font-display:swap;src:url(fonts/manrope-rdzen.woff2) format("woff2");unicode-range:U+0020-007E,U+00A0,U+00A9,U+00AB,U+00B0,U+00B2,U+00B7,U+00BB,U+00D3,U+00D7,U+00F3,U+2013-2014,U+2018-2019,U+201C-201E,U+2022,U+2026,U+20AC}
+@font-face{font-family:"Manrope";font-weight:400 800;font-display:swap;src:url(fonts/manrope-pl.woff2) format("woff2");unicode-range:U+0104-0107,U+0118-0119,U+0141-0144,U+015A-015B,U+0179-017C}
+:root{--br:#482810;--br2:#2a1608;--mi:#8f4a17;--mi2:#a85a1f;--pe:#e8d0b0;--sz:#f1f3f4;--tx:#21160d;--tx2:#5b4f46;--li:#dde1e3;--hh:72px}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:var(--hh)}
+body{margin:0;background:#fff;color:var(--tx);font:17px/1.65 "Manrope",Arial,sans-serif;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+img{display:block;max-width:100%;height:auto}
+a{color:inherit}
+h1,h2,h3{font-family:"Fraunces",Georgia,serif;font-weight:600;line-height:1.12;margin:0;color:var(--br);letter-spacing:-.01em}
+h2{font-size:clamp(30px,4.2vw,52px)}
+h3{font-size:clamp(21px,2vw,25px)}
+p{margin:0 0 14px}
+.w{width:min(1240px,100% - 40px);margin:0 auto}
+.lin{fill:none;stroke:currentColor;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:52px;padding:0 26px;border-radius:6px;font-weight:700;font-size:16px;text-decoration:none;border:2px solid transparent;transition:background .2s,border-color .2s,color .2s;cursor:pointer}
+.btn svg{width:20px;height:20px}
+.btn-m{background:var(--mi);color:#fff}
+.btn-m:hover{background:var(--mi2)}
+.btn-o{border-color:rgba(255,255,255,.85);color:#fff}
+.btn-o:hover{background:#fff;color:var(--br)}
+.btn-b{border-color:var(--br);color:var(--br)}
+.btn-b:hover{background:var(--br);color:#fff}
+
+/* naglowek */
+.nag{position:sticky;top:0;z-index:50;background:#fff;height:var(--hh);border-bottom:1px solid var(--li)}
+.nag .w{height:100%;display:flex;align-items:center;gap:24px}
+.marka{display:flex;align-items:center;gap:12px;text-decoration:none;margin-right:auto}
+.marka img{width:50px;height:50px}
+.marka span{font-family:"Fraunces",Georgia,serif;font-weight:600;font-size:22px;color:var(--br);line-height:1}
+.menu{display:flex;gap:26px;list-style:none;margin:0;padding:0}
+.menu a{text-decoration:none;font-weight:600;font-size:15.5px;color:var(--tx);padding:6px 0;border-bottom:2px solid transparent}
+.menu a:hover,.menu a.akt{border-color:var(--mi);color:var(--br)}
+.nag .tel{min-height:44px;padding:0 18px;font-size:15px}
+.burg{display:none;width:46px;height:46px;border:0;background:none;color:var(--br);cursor:pointer;padding:0}
+.burg svg{width:30px;height:30px}
+
+/* pierwszy ekran */
+.hero{position:relative;min-height:calc(100svh - var(--hh));display:flex;align-items:flex-end;color:#fff;overflow:hidden;background:#3a2414}
+.hero picture,.hero picture img{position:absolute;inset:0;width:100%;height:100%}
+.hero picture img{object-fit:cover;object-position:38% 50%}
+.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(28,14,4,.78) 0%,rgba(28,14,4,.45) 45%,rgba(28,14,4,.05) 75%),linear-gradient(0deg,rgba(28,14,4,.55),rgba(28,14,4,0) 45%)}
+.hero .w{position:relative;z-index:2;padding:72px 0 64px}
+.hero h1{color:#fff;font-size:clamp(36px,5.4vw,74px);max-width:820px;font-weight:600}
+.hero h1 em{font-style:italic;font-weight:400;display:block;color:var(--pe)}
+.hero p{font-size:clamp(17px,1.5vw,20px);max-width:560px;margin:22px 0 30px;color:#f6efe6}
+.hero .akcje{display:flex;flex-wrap:wrap;gap:14px}
+.galazka{display:block;width:150px;height:26px;color:var(--mi);margin:18px 0 0}
+.hero .galazka{color:var(--pe);margin:0 0 18px}
+
+/* o nas */
+.sek{padding:clamp(70px,9vw,120px) 0}
+.sz{background:var(--sz)}
+.onas{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(36px,6vw,90px);align-items:center}
+.onas .lead{font-size:clamp(18px,1.6vw,21px);color:var(--tx);margin-top:22px}
+.onas p{color:var(--tx2)}
+.owal{position:relative;aspect-ratio:4/5;border-radius:50%/42%;overflow:hidden;border:2px solid var(--br);outline:1px solid var(--br);outline-offset:8px;margin:10px}
+.owal img{width:100%;height:100%;object-fit:cover}
+.fakty{display:grid;grid-template-columns:1fr 1fr;gap:22px 28px;margin-top:34px;padding-top:30px;border-top:1px solid var(--li)}
+.fakt{display:flex;gap:14px;align-items:flex-start}
+.fakt svg{flex:none;width:44px;height:44px;color:var(--br)}
+.fakt b{display:block;color:var(--br);font-size:16.5px;margin-bottom:2px}
+.fakt span{font-size:15px;color:var(--tx2);line-height:1.5}
+
+/* pokoje */
+.glowa{display:flex;justify-content:space-between;align-items:flex-end;gap:30px;margin-bottom:38px}
+.glowa p{max-width:520px;color:var(--tx2);margin:16px 0 0}
+.strz{display:flex;gap:10px;flex:none}
+.strz button{width:52px;height:52px;border-radius:50%;border:2px solid var(--br);background:#fff;color:var(--br);cursor:pointer;display:grid;place-items:center}
+.strz button:hover{background:var(--br);color:#fff}
+.strz svg{width:22px;height:22px}
+.tasma{display:flex;gap:18px;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;padding-bottom:4px;cursor:grab;-webkit-overflow-scrolling:touch}
+.tasma::-webkit-scrollbar{display:none}
+.tasma figure{margin:0;flex:0 0 clamp(270px,38vw,520px);scroll-snap-align:start}
+.tasma img{width:100%;aspect-ratio:3/2;object-fit:cover;border-radius:4px;user-select:none;-webkit-user-drag:none}
+.tasma figcaption{font-size:14.5px;color:var(--tx2);margin-top:10px}
+.wypos{display:flex;flex-wrap:wrap;gap:10px;margin-top:34px;padding:0;list-style:none}
+.wypos li{background:#fff;border:1px solid var(--li);border-radius:40px;padding:9px 18px;font-size:15px;font-weight:600;color:var(--br)}
+
+/* dla kogo */
+.karty{display:grid;grid-template-columns:repeat(4,1fr);gap:24px}
+.karta{display:flex;flex-direction:column}
+.karta .foto{aspect-ratio:3/4;border-radius:50% 50% 6px 6px/34% 34% 6px 6px;overflow:hidden;border:2px solid var(--br)}
+.karta .foto img{width:100%;height:100%;object-fit:cover;transition:transform .5s}
+.karta:hover .foto img{transform:scale(1.04)}
+.karta h3{margin:20px 0 8px}
+.karta p{font-size:15.5px;color:var(--tx2);margin:0}
+
+/* kuchnia - ciemna */
+.ciem{background:var(--br2);color:#efe3d3}
+.ciem h2,.ciem h3{color:#fff}
+.ciem .galazka{color:var(--pe)}
+.kuch{display:grid;grid-template-columns:1fr 1fr;gap:clamp(36px,5vw,80px);align-items:center}
+.kuch p{color:#d9c9b5}
+.kuch .zdj{display:grid;grid-template-columns:1.25fr 1fr;gap:14px}
+.kuch .zdj img{width:100%;height:100%;object-fit:cover;border-radius:4px}
+.kuch .zdj .a{grid-row:span 2;aspect-ratio:3/4}
+.kuch .zdj .b,.kuch .zdj .c{aspect-ratio:1}
+.tele{display:grid;gap:12px;margin-top:28px}
+.tele a{display:flex;align-items:center;gap:16px;text-decoration:none;padding:16px 20px;border:1px solid rgba(232,208,176,.35);border-radius:6px;transition:background .2s}
+.tele a:hover{background:rgba(232,208,176,.08)}
+.tele svg{width:26px;height:26px;color:var(--pe);flex:none}
+.tele b{display:block;color:#fff;font-size:20px;font-family:"Fraunces",Georgia,serif;font-weight:600}
+.tele span{font-size:14.5px;color:#cbb79f}
+
+/* ogrod */
+.ogrod{display:grid;grid-template-columns:repeat(12,1fr);gap:16px}
+.ogrod figure{margin:0;position:relative;overflow:hidden;border-radius:4px}
+.ogrod img{width:100%;height:100%;object-fit:cover}
+.ogrod figcaption{position:absolute;left:0;right:0;bottom:0;padding:40px 20px 16px;color:#fff;font-weight:700;font-size:16px;background:linear-gradient(0deg,rgba(28,14,4,.75),rgba(28,14,4,0))}
+.o1{grid-column:span 7;aspect-ratio:3/2}
+.o2{grid-column:span 5}
+.o3,.o4,.o5{grid-column:span 4;aspect-ratio:4/3}
+.atrak{display:grid;grid-template-columns:repeat(4,1fr);gap:26px;margin-top:44px}
+.atrak div{border-top:2px solid var(--br);padding-top:18px}
+.atrak svg{width:46px;height:46px;color:var(--br);margin-bottom:10px}
+.atrak b{display:block;color:var(--br);font-size:17px;margin-bottom:4px}
+.atrak span{font-size:15px;color:var(--tx2);line-height:1.5}
+
+/* kontakt */
+.kont{display:grid;grid-template-columns:.9fr 1.1fr;gap:clamp(36px,5vw,80px);align-items:start}
+.dane{margin-top:26px;display:grid;gap:18px}
+.dane div{display:flex;gap:14px}
+.dane svg{width:24px;height:24px;color:var(--mi);flex:none;margin-top:3px}
+.dane b{display:block;color:var(--br)}
+.dane a{text-decoration:none;font-weight:600}
+.dane a:hover{color:var(--mi)}
+form{background:var(--sz);border-radius:8px;padding:clamp(24px,3vw,40px);display:grid;grid-template-columns:1fr 1fr;gap:16px}
+form h3{grid-column:1/-1;margin-bottom:4px}
+label{display:grid;gap:6px;font-size:14.5px;font-weight:700;color:var(--br)}
+label.cal{grid-column:1/-1}
+input,textarea,select{font:inherit;font-size:16px;padding:13px 14px;border:1px solid #c9ced1;border-radius:5px;background:#fff;color:var(--tx);width:100%}
+input:focus,textarea:focus,select:focus{outline:2px solid var(--mi);outline-offset:1px;border-color:var(--mi)}
+textarea{min-height:110px;resize:vertical}
+form .btn{grid-column:1/-1;width:100%}
+.info{grid-column:1/-1;font-size:14px;color:var(--tx2);margin:0}
+.info[hidden]{display:none}
+
+/* stopka */
+.stopka{background:var(--br2);color:#cbb79f;padding:56px 0 30px;font-size:15px}
+.stopka .gora{display:grid;grid-template-columns:auto 1fr 1fr 1fr;gap:34px;align-items:start}
+.stopka img{width:96px;height:96px}
+.stopka .gora b{color:#fff;display:block;margin-bottom:6px;font-size:16px}
+.stopka a{text-decoration:none}
+.stopka a:hover{color:#fff}
+.stopka .dol{display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px;border-top:1px solid rgba(232,208,176,.2);margin-top:40px;padding-top:22px}
+.wylinka-badge{display:inline-flex;align-items:center;gap:.4em;color:inherit;text-decoration:none;font-size:.875em;line-height:1;opacity:.85}
+.wylinka-badge:hover,.wylinka-badge:focus-visible{opacity:1}
+.wylinka-badge:focus-visible{outline:2px solid currentColor;outline-offset:3px;border-radius:2px}
+.wylinka-badge svg{width:18px;height:18px;flex:none;overflow:visible}
+.wylinka-badge b{font-weight:600}
+.wylinka-badge .wy-old{opacity:.45;transform-origin:40px 30px;transition:transform .32s cubic-bezier(.3,.7,.4,1),opacity .32s ease-out}
+.wylinka-badge .wy-pod{opacity:0;transition:opacity .2s ease-out .08s}
+.wylinka-badge:hover .wy-old,.wylinka-badge:focus-visible .wy-old{transform:translate(9px,7px) rotate(9deg);opacity:0}
+.wylinka-badge:hover .wy-pod,.wylinka-badge:focus-visible .wy-pod{opacity:1}
+@media (prefers-reduced-motion:reduce){.wylinka-badge .wy-old,.wylinka-badge .wy-pod{transition:none}.wylinka-badge:hover .wy-old,.wylinka-badge:focus-visible .wy-old{transform:none;opacity:.45}.wylinka-badge:hover .wy-pod,.wylinka-badge:focus-visible .wy-pod{opacity:0}}
+
+@media (max-width:1180px){.menu{gap:18px}.menu a{font-size:14.5px}.nag .tel{display:none}}
+@media (max-width:980px){
+ :root{--hh:64px}
+ .burg{display:block}
+ .marka img{width:44px;height:44px}.marka span{font-size:20px}
+ .menu{position:fixed;top:var(--hh);left:0;right:0;flex-direction:column;gap:0;background:#fff;padding:8px 20px 24px;border-bottom:1px solid var(--li);box-shadow:0 18px 30px rgba(0,0,0,.08);display:none}
+ .menu.otw{display:flex}
+ .menu a{display:block;padding:14px 0;font-size:18px;border-bottom:1px solid var(--li)}
+ .menu a.akt{border-bottom-color:var(--li);color:var(--mi)}
+ .onas,.kuch,.kont{grid-template-columns:1fr}
+ .onas .owal{max-width:420px;margin:10px auto}
+ .karty{grid-template-columns:1fr 1fr}
+ .atrak{grid-template-columns:1fr 1fr}
+ .stopka .gora{grid-template-columns:1fr 1fr}
+ .stopka .gora>div:first-child{grid-column:1/-1}
+}
+@media (max-width:640px){
+ body{font-size:16px}
+ .w{width:calc(100% - 32px)}
+ .hero{min-height:calc(100svh - var(--hh))}
+ .hero::after{background:linear-gradient(0deg,rgba(28,14,4,.86) 0%,rgba(28,14,4,.55) 55%,rgba(28,14,4,.2) 100%)}
+ .hero picture img{object-position:30% 50%}
+ .hero .w{padding:40px 0 30px}
+ .hero h1{font-size:clamp(31px,8.6vw,40px)}
+ .hero p{font-size:16px;margin:14px 0 24px}
+ .hero .galazka{margin-bottom:12px;width:120px;height:22px}
+ .hero .akcje{flex-direction:column;gap:10px}
+ .hero .btn{width:100%;min-height:50px}
+ .glowa{flex-direction:column;align-items:flex-start;margin-bottom:26px}
+ .strz{display:none}
+ .tasma figure{flex-basis:84%}
+ .fakty{grid-template-columns:1fr}
+ .karty{grid-template-columns:1fr 1fr;gap:16px}
+ .karta h3{font-size:19px;margin-top:14px}
+ .karta p{font-size:14.5px}
+ .ogrod{grid-template-columns:1fr 1fr;gap:10px}
+ .o1{grid-column:1/-1}
+ .o2{grid-column:1/-1;aspect-ratio:3/2}
+ .o3,.o4{grid-column:span 1;aspect-ratio:1}
+ .o5{grid-column:1/-1;aspect-ratio:3/2}
+ .ogrod figcaption{font-size:14px;padding:30px 12px 10px}
+ .atrak{grid-template-columns:1fr;gap:20px}
+ form{grid-template-columns:1fr}
+ .stopka .gora{grid-template-columns:1fr 1fr;gap:24px}
+}
+@media (max-width:380px){.karty{grid-template-columns:1fr}.hero h1{font-size:30px}}
+@media (max-height:700px) and (max-width:640px){.hero .w{padding:26px 0 22px}.hero p{margin:10px 0 24px}.hero .galazka{display:none}}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+ <symbol id="i-galaz" viewBox="0 0 150 26"><path class="lin" d="M2 20C40 22 90 18 148 8"/><g class="lin"><path d="M28 21c-2-8 4-13 10-14-1 7-4 12-10 14z"/><path d="M52 20c2-8 9-11 15-10-3 6-8 10-15 10z"/><path d="M80 17c-1-8 5-12 11-13-1 7-5 11-11 13z"/><path d="M104 14c3-7 10-9 15-8-3 6-9 9-15 8z"/><path d="M128 10c0-7 6-10 12-10 0 6-5 9-12 10z"/></g></symbol>
+ <symbol id="i-chata" viewBox="0 0 48 48"><g class="lin"><path d="M5 24 18 11h14l11 13"/><path d="M8 22c6-2 26-2 32 0"/><path d="M10 23v16h28V23"/><path d="M21 39v-9h6v9"/><path d="M13 28h4v4h-4zM31 28h4v4h-4z"/><path d="M29 11V6h4v6"/><path d="M31 4c-2-1.5 1-2.5 0-4"/><path d="M4 41h40"/></g></symbol>
+ <symbol id="i-kolo" viewBox="0 0 48 48"><g class="lin"><circle cx="24" cy="24" r="17"/><circle cx="24" cy="24" r="13.5"/><circle cx="24" cy="24" r="3.2"/><path d="M24 10.5v10.3M24 27.2v10.3M10.5 24h10.3M27.2 24h10.3M14.5 14.5l7.2 7.2M26.3 26.3l7.2 7.2M33.5 14.5l-7.2 7.2M21.7 26.3l-7.2 7.2"/></g></symbol>
+ <symbol id="i-konik" viewBox="0 0 48 48"><g class="lin"><path d="M5 38c10 6 28 6 38 0"/><path d="M14 26h17c2 0 3-1 3-3l1-8 5 2c1 .5 1 2 0 3l-2 2"/><path d="M35 15l-1-4 3 1"/><path d="M14 26l-4 13M18 26l-2 13M29 26l2 13M32 25l4 14"/><path d="M14 26c-3-1-5-3-6-6"/><path d="M19 22h10"/></g></symbol>
+ <symbol id="i-hust" viewBox="0 0 48 48"><g class="lin"><path d="M7 42 13 7M41 42 35 7M10 7h28"/><path d="M19 7v22M29 7v22"/><path d="M16 29h16v3H16z"/></g></symbol>
+ <symbol id="i-dym" viewBox="0 0 48 48"><g class="lin"><path d="M10 40h28"/><path d="M14 40l8-10M34 40l-8-10M20 36l8 4"/><path d="M24 30c-5-4-4-9 0-13 1 4 4 5 4 9 0 2-2 4-4 4z"/><path d="M24 12c-2-2 1-4 0-7"/></g></symbol>
+ <symbol id="i-tel" viewBox="0 0 24 24"><path class="lin" d="M5 3h4l2 5-2.5 1.5a11 11 0 0 0 6 6L16 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 5a2 2 0 0 1 2-2"/></symbol>
+ <symbol id="i-mail" viewBox="0 0 24 24"><g class="lin"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></g></symbol>
+ <symbol id="i-pin" viewBox="0 0 24 24"><g class="lin"><path d="M12 21s-7-6.2-7-12a7 7 0 0 1 14 0c0 5.8-7 12-7 12z"/><circle cx="12" cy="9" r="2.5"/></g></symbol>
+ <symbol id="i-l" viewBox="0 0 24 24"><path class="lin" d="M15 5l-7 7 7 7"/></symbol>
+ <symbol id="i-p" viewBox="0 0 24 24"><path class="lin" d="M9 5l7 7-7 7"/></symbol>
+</svg>
+
+<header class="nag">
+ <div class="w">
+  <a class="marka" href="#top" aria-label="Dworek Izydory - strona główna"><img src="img/logo-120.webp" width="50" height="50" alt="Logo Dworek Izydory"><span>Dworek Izydory</span></a>
+  <nav aria-label="Menu główne">
+   <ul class="menu" id="menu">
+    <li><a href="#top" class="akt">Start</a></li>
+    <li><a href="#pokoje">Pokoje</a></li>
+    <li><a href="#dla-kogo">Dla kogo</a></li>
+    <li><a href="#kuchnia">Kuchnia i sala</a></li>
+    <li><a href="#ogrod">Ogród</a></li>
+    <li><a href="#kontakt">Kontakt</a></li>
+   </ul>
+  </nav>
+  <a class="btn btn-m tel" href="tel:500617071"><svg><use href="#i-tel"/></svg>500 617 071</a>
+  <button class="burg" aria-label="Otwórz menu" aria-expanded="false" aria-controls="menu"><svg viewBox="0 0 24 24"><path class="lin" d="M3 7h18M3 12h18M3 17h18"/></svg></button>
+ </div>
+</header>
+
+<main id="top">
+<section class="hero">
+ <picture>
+  <img src="img/hero-1600.webp" srcset="img/hero-960.webp 960w, img/hero-1600.webp 1600w, img/hero-2560.webp 2560w" sizes="(orientation:portrait) 160vh, 100vw" width="2560" height="1707" alt="Drewniana wiata z ławami w ogrodzie Dworku Izydory" fetchpriority="high">
+ </picture>
+ <div class="w">
+  <h1>Noclegi w Stoczku Łukowskim <em>pod starymi drzewami</em></h1>
+  <p>Całoroczne pokoje z łazienkami, ogród z wiatą, grillem i placem zabaw, sala z kominkiem i domowa kuchnia. Dla rodzin, firm i grup szkolnych.</p>
+  <div class="akcje">
+   <a class="btn btn-m" href="tel:500617071"><svg><use href="#i-tel"/></svg>Zadzwoń: 500 617 071</a>
+   <a class="btn btn-o" href="#kontakt">Zapytaj o wolny termin</a>
+  </div>
+ </div>
+</section>
+
+<section class="sek" id="o-nas">
+ <div class="w onas">
+  <div>
+   <h2>Dom, do którego się wraca</h2>
+   <svg class="galazka" aria-hidden="true"><use href="#i-galaz"/></svg>
+   <p class="lead">Dworek Izydory to ośrodek w Stoczku Łukowskim, blisko Łukowa i Żelechowa. Wjeżdża się do nas aleją wysokich drzew, a za domem czeka ogród z wiatą, ogniskiem i placem zabaw.</p>
+   <p>Nocujemy przez cały rok: pary i rodziny w drodze, pracowników firm na dłuższe pobyty, klasy na zielonych szkołach. Zależy nam na czystości, spokoju i domowej atmosferze, dzięki której wielu Gości przyjeżdża do nas regularnie.</p>
+   <div class="fakty">
+    <div class="fakt"><svg aria-hidden="true"><use href="#i-chata"/></svg><div><b>Pokoje z łazienkami</b><span>w każdym TV, lodówka, czajnik i ręczniki</span></div></div>
+    <div class="fakt"><svg aria-hidden="true"><use href="#i-kolo"/></svg><div><b>Wi-Fi i parking</b><span>bezpłatnie, na terenie ośrodka</span></div></div>
+    <div class="fakt"><svg aria-hidden="true"><use href="#i-konik"/></svg><div><b>Plac zabaw</b><span>dmuchańce, trampoliny, huśtawki, tyrolka</span></div></div>
+    <div class="fakt"><svg aria-hidden="true"><use href="#i-dym"/></svg><div><b>Grupy i firmy</b><span>cena do uzgodnienia przy dłuższym pobycie, faktura VAT</span></div></div>
+   </div>
+  </div>
+  <div class="owal"><img src="img/wjazd-900.webp" srcset="img/wjazd-600.webp 600w, img/wjazd-900.webp 900w, img/wjazd-1600.webp 1600w" sizes="(max-width:980px) 420px, 40vw" width="900" height="652" loading="lazy" alt="Wjazd do Dworku Izydory aleją starych drzew"></div>
+ </div>
+</section>
+
+<section class="sek sz" id="pokoje">
+ <div class="w">
+  <div class="glowa">
+   <div>
+    <h2>Pokoje na noc, tydzień i cały sezon</h2>
+    <svg class="galazka" aria-hidden="true"><use href="#i-galaz"/></svg>
+    <p>Jasne pokoje jedno- i wieloosobowe, część z aneksem kuchennym i wyjściem do ogrodu. Przy dłuższym pobycie i rezerwacji grupowej cenę ustalamy indywidualnie.</p>
+   </div>
+   <div class="strz"><button type="button" data-k="-1" aria-label="Poprzednie zdjęcie"><svg><use href="#i-l"/></svg></button><button type="button" data-k="1" aria-label="Następne zdjęcie"><svg><use href="#i-p"/></svg></button></div>
+  </div>
+  <div class="tasma" id="tasma">
+   <figure><img src="img/pokoj1-900.webp" srcset="img/pokoj1-600.webp 600w, img/pokoj1-900.webp 900w, img/pokoj1-1600.webp 1600w" sizes="(max-width:640px) 84vw, 520px" width="900" height="600" loading="lazy" alt="Pokój wieloosobowy z kącikiem jadalnym"><figcaption>Pokój wieloosobowy z kącikiem jadalnym</figcaption></figure>
+   <figure><img src="img/pokoj2-900.webp" srcset="img/pokoj2-600.webp 600w, img/pokoj2-900.webp 900w, img/pokoj2-1600.webp 1600w" sizes="(max-width:640px) 84vw, 520px" width="900" height="600" loading="lazy" alt="Pokój z sofą i telewizorem"><figcaption>Miejsce do odpoczynku i telewizor</figcaption></figure>
+   <figure><img src="img/pokoj3-900.webp" srcset="img/pokoj3-600.webp 600w, img/pokoj3-900.webp 900w, img/pokoj3-1600.webp 1600w" sizes="(max-width:640px) 84vw, 520px" width="900" height="585" loading="lazy" alt="Pokój z sofą i łóżkami"><figcaption>Pokój rodzinny z sofą</figcaption></figure>
+   <figure><img src="img/pokoj4-900.webp" srcset="img/pokoj4-600.webp 600w, img/pokoj4-900.webp 900w, img/pokoj4-1600.webp 1600w" sizes="(max-width:640px) 84vw, 520px" width="900" height="600" loading="lazy" alt="Pokój dwuosobowy z dużym łóżkiem"><figcaption>Pokój dwuosobowy</figcaption></figure>
+   <figure><img src="img/pokoj5-900.webp" srcset="img/pokoj5-600.webp 600w, img/pokoj5-900.webp 900w, img/pokoj5-1600.webp 1600w" sizes="(max-width:640px) 84vw, 520px" width="900" height="600" loading="lazy" alt="Pokój z wyjściem do ogrodu"><figcaption>Pokój z wyjściem do ogrodu</figcaption></figure>
+   <figure><img src="img/aneks-900.webp" srcset="img/aneks-600.webp 600w, img/aneks-900.webp 900w, img/aneks-1600.webp 1600w" sizes="(max-width:640px) 84vw, 520px" width="900" height="678" loading="lazy" alt="Aneks kuchenny przy pokoju"><figcaption>Aneks kuchenny</figcaption></figure>
+   <figure><img src="img/pokoj6-900.webp" srcset="img/pokoj6-600.webp 600w, img/pokoj6-900.webp 900w, img/pokoj6-1600.webp 1600w" sizes="(max-width:640px) 84vw, 520px" width="900" height="600" loading="lazy" alt="Pokój trzyosobowy ze stołem"><figcaption>Pokój dla pracowników i grup</figcaption></figure>
+   <figure><img src="img/hol-900.webp" srcset="img/hol-600.webp 600w, img/hol-900.webp 900w, img/hol-1600.webp 1600w" sizes="(max-width:640px) 84vw, 520px" width="900" height="591" loading="lazy" alt="Hol z fotelem i regałem z książkami"><figcaption>Hol z biblioteczką</figcaption></figure>
+  </div>
+  <ul class="wypos">
+   <li>Łazienka w każdym pokoju</li><li>Telewizor</li><li>Lodówka i czajnik</li><li>Ręczniki</li><li>Bezpłatne Wi-Fi</li><li>Parking</li><li>Faktura VAT</li>
+  </ul>
+ </div>
+</section>
+
+<section class="sek" id="dla-kogo">
+ <div class="w">
+  <div class="glowa"><div><h2>Dla kogo jest Dworek</h2><svg class="galazka" aria-hidden="true"><use href="#i-galaz"/></svg></div></div>
+  <div class="karty">
+   <article class="karta"><div class="foto"><img src="img/pokoj4-600.webp" width="600" height="400" loading="lazy" alt="Pokój dwuosobowy"></div><h3>Rodziny i pary</h3><p>Spokojny weekend, nocleg w trasie albo pobyt przy okazji rodzinnej uroczystości.</p></article>
+   <article class="karta"><div class="foto"><img src="img/pokoj6-600.webp" width="600" height="400" loading="lazy" alt="Pokój z kilkoma łóżkami"></div><h3>Pracownicy firm</h3><p>Wygodne pokoje na dłuższe pobyty, faktura VAT i cena ustalana przy większej rezerwacji.</p></article>
+   <article class="karta"><div class="foto"><img src="img/dmuchance-600.webp" width="600" height="450" loading="lazy" alt="Dzieci na dmuchanej zjeżdżalni w ogrodzie"></div><h3>Zielone szkoły i wycieczki</h3><p>Bezpieczna baza dla klas i kolonii, z ogrodem, ogniskiem i placem zabaw na miejscu.</p></article>
+   <article class="karta"><div class="foto"><img src="img/przyjecie-600.webp" width="600" height="450" loading="lazy" alt="Stoły nakryte na przyjęcie urodzinowe w ogrodzie"></div><h3>Urodziny i integracje</h3><p>Spotkania rodzinne, urodziny dzieci i wyjazdy integracyjne pod wiatą albo w sali.</p></article>
+  </div>
+ </div>
+</section>
+
+<section class="sek ciem" id="kuchnia">
+ <div class="w kuch">
+  <div class="zdj">
+   <img class="a" src="img/sala-900.webp" srcset="img/sala-600.webp 600w, img/sala-900.webp 900w" sizes="(max-width:980px) 55vw, 330px" width="900" height="675" loading="lazy" alt="Sala z kominkiem i drewnianymi stołami">
+   <img class="b" src="img/sala2-600.webp" width="600" height="400" loading="lazy" alt="Sala restauracyjna z drewnianymi meblami">
+   <img class="c" src="img/wiata-600.webp" width="600" height="400" loading="lazy" alt="Wiata z ławami w ogrodzie">
+  </div>
+  <div>
+   <h2>Kuchnia, sala z kominkiem i wiata</h2>
+   <svg class="galazka" aria-hidden="true"><use href="#i-galaz"/></svg>
+   <p>Na miejscu działa restauracja z pizzerią i domowymi obiadami, zamówienia przyjmujemy pod osobnym numerem. Sala z kominkiem i duża drewniana wiata w ogrodzie mieszczą imprezy okolicznościowe, od urodzin po spotkania firmowe.</p>
+   <div class="tele">
+    <a href="tel:500617071"><svg aria-hidden="true"><use href="#i-tel"/></svg><div><b>500 617 071</b><span>noclegi, hotel, imprezy okolicznościowe</span></div></a>
+    <a href="tel:505314716"><svg aria-hidden="true"><use href="#i-tel"/></svg><div><b>505 314 716</b><span>restauracja, pizzeria, zamówienia</span></div></a>
+   </div>
+  </div>
+ </div>
+</section>
+
+<section class="sek sz" id="ogrod">
+ <div class="w">
+  <div class="glowa"><div><h2>Ogród dla dzieci i dorosłych</h2><svg class="galazka" aria-hidden="true"><use href="#i-galaz"/></svg><p>Między drzewami jest miejsce na wszystko: na zabawę, wspólny stół, ognisko i rower.</p></div></div>
+  <div class="ogrod">
+   <figure class="o1"><img src="img/wiata-1600.webp" srcset="img/wiata-900.webp 900w, img/wiata-1600.webp 1600w" sizes="(max-width:640px) 100vw, 58vw" width="1600" height="1067" loading="lazy" alt="Duża drewniana wiata z ławami"><figcaption>Drewniana wiata w ogrodzie</figcaption></figure>
+   <figure class="o2"><img src="img/dmuchance-900.webp" srcset="img/dmuchance-600.webp 600w, img/dmuchance-900.webp 900w, img/dmuchance-1600.webp 1600w" sizes="(max-width:640px) 100vw, 42vw" width="900" height="675" loading="lazy" alt="Dmuchane zjeżdżalnie na placu zabaw"><figcaption>Dmuchańce i tyrolka</figcaption></figure>
+   <figure class="o3"><img src="img/trampoliny-600.webp" srcset="img/trampoliny-600.webp 600w, img/trampoliny-900.webp 900w" sizes="(max-width:640px) 50vw, 33vw" width="600" height="450" loading="lazy" alt="Trampoliny i koło chomika"><figcaption>Trampoliny i koło chomika</figcaption></figure>
+   <figure class="o4"><img src="img/przyjecie-600.webp" srcset="img/przyjecie-600.webp 600w, img/przyjecie-900.webp 900w" sizes="(max-width:640px) 50vw, 33vw" width="600" height="450" loading="lazy" alt="Przyjęcie urodzinowe pod parasolami"><figcaption>Przyjęcia na trawie</figcaption></figure>
+   <figure class="o5"><img src="img/drzewa-900.webp" srcset="img/drzewa-600.webp 600w, img/drzewa-900.webp 900w, img/drzewa-1600.webp 1600w" sizes="(max-width:640px) 100vw, 33vw" width="900" height="674" loading="lazy" alt="Teren ośrodka wśród drzew"><figcaption>Cień starych drzew</figcaption></figure>
+  </div>
+  <div class="atrak">
+   <div><svg aria-hidden="true"><use href="#i-hust"/></svg><b>Plac zabaw</b><span>dmuchańce, trampoliny, huśtawki, tyrolka i "koło chomika"</span></div>
+   <div><svg aria-hidden="true"><use href="#i-dym"/></svg><b>Grill i ognisko</b><span>wieczory przy ogniu w gronie rodziny i znajomych</span></div>
+   <div><svg aria-hidden="true"><use href="#i-kolo"/></svg><b>Rowery</b><span>wypożyczalnia rowerów dla całej rodziny</span></div>
+   <div><svg aria-hidden="true"><use href="#i-konik"/></svg><b>Urodziny dzieci</b><span>organizujemy urodziny i spotkania rodzinne</span></div>
+  </div>
+ </div>
+</section>
+
+<section class="sek" id="kontakt">
+ <div class="w kont">
+  <div>
+   <h2>Zapytaj o wolny termin</h2>
+   <svg class="galazka" aria-hidden="true"><use href="#i-galaz"/></svg>
+   <p>Najszybciej telefonicznie. Przy grupach i dłuższych pobytach podamy cenę dopasowaną do liczby osób i terminu.</p>
+   <div class="dane">
+    <div><svg aria-hidden="true"><use href="#i-pin"/></svg><span><b>Ośrodek Rekreacyjno-Sportowy IZYDORY</b>ul. Nowoprojektowana 1, 21-450 Stoczek Łukowski<br><a href="https://www.google.com/maps/search/?api=1&amp;query=Dworek+Izydory+Stoczek+%C5%81ukowski" target="_blank" rel="noopener">Pokaż na mapie Google</a></span></div>
+    <div><svg aria-hidden="true"><use href="#i-tel"/></svg><span><b>Noclegi i imprezy</b><a href="tel:500617071">500 617 071</a></span></div>
+    <div><svg aria-hidden="true"><use href="#i-tel"/></svg><span><b>Restauracja i pizzeria</b><a href="tel:505314716">505 314 716</a></span></div>
+    <div><svg aria-hidden="true"><use href="#i-mail"/></svg><span><b>E-mail</b><a href="mailto:marcinrosa3@wp.pl">marcinrosa3@wp.pl</a></span></div>
+   </div>
+  </div>
+  <form id="form" novalidate>
+   <h3>Zapytanie o nocleg</h3>
+   <label>Imię i nazwisko<input name="imie" autocomplete="name"></label>
+   <label>Telefon<input name="tel" type="tel" autocomplete="tel"></label>
+   <label>Przyjazd<input name="od" type="date"></label>
+   <label>Wyjazd<input name="do" type="date"></label>
+   <label class="cal">Liczba osób<select name="osoby"><option>1-2 osoby</option><option>3-5 osób</option><option>6-15 osób</option><option>grupa powyżej 15 osób</option></select></label>
+   <label class="cal">Wiadomość<textarea name="wiad" placeholder="np. zielona szkoła, pobyt pracowniczy, urodziny"></textarea></label>
+   <button class="btn btn-m" type="submit">Wyślij zapytanie</button>
+   <p class="info" id="info" hidden>To podgląd strony: formularz zacznie wysyłać wiadomości po wdrożeniu.</p>
+  </form>
+ </div>
+</section>
+</main>
+
+<footer class="stopka">
+ <div class="w">
+  <div class="gora">
+   <div><img src="img/logo-240.webp" width="96" height="96" alt="Logo Dworek Izydory" loading="lazy"></div>
+   <div><b>Dworek Izydory</b>Ośrodek Rekreacyjno-Sportowy IZYDORY<br>ul. Nowoprojektowana 1<br>21-450 Stoczek Łukowski</div>
+   <div><b>Telefon</b><a href="tel:500617071">500 617 071</a> noclegi<br><a href="tel:505314716">505 314 716</a> restauracja</div>
+   <div><b>Napisz</b><a href="mailto:marcinrosa3@wp.pl">marcinrosa3@wp.pl</a><br><a href="https://www.facebook.com/share/1HDSC2e6nw" target="_blank" rel="noopener">Facebook</a></div>
+  </div>
+  <div class="dol">
+   <span>© 2026 Dworek Izydory</span>
+   <a class="wylinka-badge" href="https://wylinka.pl/?utm_source=dworekizydory.pl&amp;utm_medium=stopka&amp;utm_campaign=wykonanie" rel="noopener" title="Strona wykonana przez Wylinka"><svg viewBox="0 0 64 64" aria-hidden="true" focusable="false" fill="currentColor"><path d="M9.8 22.8l-1.2-7.9 2.2-3.7 15.5 4.6-.5 1.5-7.2 5.5 4.7 15.6 5-15.6 7 0 4.1 12.7-4.2-.9-2.6 1.8-.8-2.2-5.3 15.6-4.3 0 .4 .2-2.1 2.8-1.3-1.1 1.1-1.4-3.1 .2-.1-1.7 2.2-.1-5.7-16.5-4.8 .6-.8 3.1 0 .5-.3 .5 .8 2.2-1.6 .5-.4-1.3-.8 1.6-1.5-.8 .8-1.6-1.4 .6-.6-1.6 2.3-.8 .2-.4 1.3-4.8 5.9-.8-2.4-6.9zM15.2 13.7l-.1-.4-.4 .8-.1 .8 .1 1 .1 .4 .3 .7 .3-.9 .1-.7 0-.8z"/><path class="wy-pod" d="M37.1 49.8l-4.5-13.3 2.6-1.8 4.2 .9 .9 2.8 3-9.7 0-.5 .1-.8 3.2-8.4 .5-1 .6-1 .9-1.1 1.3-1 1.1-.7 1.4-.5 1.4-.3 .7 0 .9 0 1.2 .3 1.4 .6 .8 .5 .7 .7 .6 .7 .5 .9 .3 .9 .1 .9 0 .8-.2 .9-.5 .9-.5 .6-.7 .5-.7 .3-.1-.1 0-.1 .5-.5 .3-.7 .2-.5 0-.6-.1-.6-.3-.7-.4-.5-.4-.4-.5-.3-.6-.3-.7 0-.7 .1-.6 .1-.5 .4-.5 .5-.3 .5-.2 .7-.1 1.5-1.4 5.1-.8 3.3-.3 .7-.5 .7-6 17.5 1.9 .1-.1 1.7-3.1-.2 1.1 1.4-1.3 1.1-2.1-2.8 .4-.2z"/><path class="wy-old" d="M40.8 50l.4-.2-4.1 0-4.2-12.5 2.5-1.7 4.3 .9 .6 1.9 .6-1.6 0-.3 2.4-7.8 0-.5 .1-.8 3.2-8.4 .4-.8 .6-.9 .9-1.2 .9-.9 1.3-.8 1.4-.6 1.2-.3 1.4-.1 1.3 .1 .6 .2 .8 .3 1.1 .6 .9 .7 .7 .9 .5 .9 .3 .9 .1 1.1-.1 .9-.3 .9-.4 .7-.6 .7-.6 .4-.6 .2-.1-.1 0-.1 .5-.5 .3-.7 .2-.5 0-.5-.1-.6-.2-.6-.3-.5-.4-.5-.5-.3-.6-.3-.7-.1-.6 0-.6 .1-.6 .3-.6 .5-.3 .4-.2 .5-.1 .5-.1 1.5-1.4 5.1-.8 3.3-.3 .7-.5 .7-6 17.5 1.9 .1-.1 1.7-3.1-.2 1.1 1.4-1.3 1.1zM49.6 17.1l.6 1.7-1.5 1.9 .4 .4 1.8-2.1-.7-2.1zM48.1 28.3l.5 1.8-1.7 1.8 .4 .4 1.9-2-.6-2.2zM37.9 41.7l1.7-1.5-.4-.4-1.7 1.4zM42.6 38.7l-1.5 2.8 1.1 2-1.3 2.6 .5 .2 1.5-2.8-1.1-2 1.4-2.5z"/></svg><span>wykonanie: <b>Wylinka</b></span></a>
+  </div>
+ </div>
+</footer>
+
+<script>
+(function(){
+ var b=document.querySelector('.burg'),m=document.getElementById('menu');
+ b.addEventListener('click',function(){var o=m.classList.toggle('otw');b.setAttribute('aria-expanded',o)});
+ m.addEventListener('click',function(e){if(e.target.tagName==='A'){m.classList.remove('otw');b.setAttribute('aria-expanded','false')}});
+ var t=document.getElementById('tasma');
+ document.querySelectorAll('.strz button').forEach(function(x){x.addEventListener('click',function(){var f=t.querySelector('figure');t.scrollBy({left:(f.offsetWidth+18)*+x.dataset.k,behavior:'smooth'})})});
+ var d=false,sx=0,sl=0;
+ t.addEventListener('mousedown',function(e){d=true;sx=e.pageX;sl=t.scrollLeft;t.style.scrollSnapType='none';t.style.cursor='grabbing'});
+ window.addEventListener('mouseup',function(){if(!d)return;d=false;t.style.scrollSnapType='';t.style.cursor=''});
+ t.addEventListener('mousemove',function(e){if(!d)return;e.preventDefault();t.scrollLeft=sl-(e.pageX-sx)});
+ document.getElementById('form').addEventListener('submit',function(e){e.preventDefault();document.getElementById('info').hidden=false});
+ var linki=[].slice.call(m.querySelectorAll('a')),sek=linki.map(function(a){return document.querySelector(a.getAttribute('href')==='#top'?'.hero':a.getAttribute('href'))});
+ function akt(){var y=scrollY+120,i=0;sek.forEach(function(s,k){if(s&&s.getBoundingClientRect().top+scrollY<=y)i=k});linki.forEach(function(a,k){a.classList.toggle('akt',k===i)})}
+ addEventListener('scroll',akt,{passive:true});akt();
+})();
+</script>
+</body>
+</html>
